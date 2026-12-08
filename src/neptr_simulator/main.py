@@ -1,6 +1,6 @@
-from neptr.robot import Robot
-from neptr.simulation import simulate
-from neptr.visualization import draw_simulation
+from neptr_simulator.robot import Robot
+from neptr_simulator.simulation import simulate
+from neptr_simulator.visualization import draw_simulation
 
 
 def main():

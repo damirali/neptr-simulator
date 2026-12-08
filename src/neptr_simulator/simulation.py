@@ -1,4 +1,4 @@
-from neptr.robot import Robot
+from neptr_simulator.robot import Robot
 
 
 def simulate(
