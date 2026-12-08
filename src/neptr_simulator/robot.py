@@ -26,5 +26,19 @@ def step(
     linear_velocity = (v_right + v_left)/2
     angular_velocity = (v_right - v_left)/self.wheel_base
 
+    #change
+    dx = linear_velocity * math.cos(self.theta) * dt
+    dy = linear_velocity * math.sin(self.theta) * dt
+    dtheta = angular_velocity * dt
+
+    self.x += dx
+    self.y += dy
+    self.theta += dtheta
+
+    self.theta = math.atan2(
+        math.sin(self.theta),
+        math.cos(self.theta)
+    )
+
 
 
